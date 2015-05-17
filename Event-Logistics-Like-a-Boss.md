@@ -1,7 +1,11 @@
 # Choosing a Date & Time
 
-# Locations
-* Check WiFi capabilities ahead of time and have an offline backup plan
+# Venues
+* When evaluating a venue, consider:
+** Size: Will it fit your anticipated group size comfortably (not too crowded, not too empty)
+** Sound: Can multiple conversations happen at once without shouting? Is there a sound system that comes with?
+** WiFi capabilities (but always have an offline backup plan)
+** Accessibility: Is it wheelchair accessible? Consider posting accessibility information on your event registration page (width of doors, ramps, elevators, etc.)
 
 # Mentorship
 * Try and get a mentor:student ratio of around 1:5 or more
@@ -11,9 +15,11 @@
 * Send attendees a reminder email the day before to increase turnout.
 * For free events you can expect a decent percentage of people to not attend
 * Encourage breaks—people who are head's down can stay that way, but plenty of people will appreciate the prompt
+* Adopt a code of conduct and make it easy for people to get help if they need it
+* Encourage people to throw their hands in the air and yell 'WOOOO!!' each and every time they complete a challenge, as it tends to keep the ambient noise level up which encourages more question asking
 
 # Food
-* 
+* Label food options with allergens
 
 # Swag
 * 
