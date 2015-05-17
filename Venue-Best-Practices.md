@@ -6,6 +6,7 @@ When evaluating a venue, consider:
 - [ ] **Accessibility**: Is it wheelchair accessible? Consider posting accessibility information on your event registration page (width of doors, ramps, elevators, etc.)
 
 ## Food & Amenities
+* Label food options with allergens
 
 ## Signage
 
