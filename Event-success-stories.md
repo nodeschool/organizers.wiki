@@ -9,4 +9,4 @@ Chapters all over the world have run successful NodeSchool events—here are som
 * [NodeSchool Budapest](https://medium.com/javascript-and-the-server/4c17b07af319)
 * [NodeSchool Madrid](https://github.com/nodeschool/madrid/blob/master/firstgathering.md)
 
-Help other organizers and add your event summary to our inventory!
+Help other organizers and add your event summary to our inventory.
