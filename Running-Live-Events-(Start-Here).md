@@ -4,7 +4,6 @@ First things first: If you're organizing a NodeSchool event, add it to this site
 
 Learn more about:
 * [Success Stories](https://github.com/nodeschool/organizers/wiki/Success-stories): What's worked for other NodeSchool chapters? What makes a great NodeSchool event?
-* **Lessons learned**: What would organizers do differently in retrospect?
 * **Sample schedules and event structures**: How have organizers structured their live events? What time should we start/stop? What about breaks?
 * **All the logistics**: Picking a date and time that will be appealing, getting swag, food, signage location tips.
 * **Code of conduct**: How to create your own code of conduct to run inclusive, safe NodeSchool events
