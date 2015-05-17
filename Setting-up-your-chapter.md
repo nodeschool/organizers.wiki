@@ -1,4 +1,4 @@
-Before you start with a workshopper
+## Before you start with a workshopper
 1. Please [Install node](https://github.com/nodeschool/discussions/wiki/Installation-suggestions) as preparation
 1. Create a folder in a directory and always work in there
 1. If you have a problem make sure that you read the description carefully
