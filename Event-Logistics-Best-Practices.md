@@ -1,4 +1,4 @@
-As our knowledge grows on each of these topics, we may want to make stand-alone pages for the content.
+We want more knowledge from chapter organizers—add your insight to this page.
 
 ## Venues
 When evaluating a venue, consider:
