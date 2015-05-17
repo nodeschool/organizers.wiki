@@ -4,5 +4,5 @@ NodeSchool is a fully community driven effort and is 100% open source. This mean
 
 Learn more about:
 * [Setting up your chapter](https://github.com/nodeschool/organizers/wiki/Setting-up-your-chapter)
-* Running live events
+* [Running live events](https://github.com/nodeschool/organizers/wiki/Running-live-events)
 * Promoting workshop content creation
