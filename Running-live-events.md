@@ -1,5 +1,7 @@
 Congratulations! You're about to run a live event. We're going to help you make it amazing.
 
+First things first: If you're organizing a NodeSchool event, add it to this site by filling out [this Google form](https://docs.google.com/forms/d/1vYW-Yw82kt_q7WDgBY6gQqFrg3zuD2rDPXEG-cbq7e4/viewform?usp=form_confirm).
+
 Learn more about:
 * **Success stories**: What's worked for other NodeSchool chapters? What makes a great NodeSchool event?
 * **Lessons learned**: What would organizers do differently in retrospect?
