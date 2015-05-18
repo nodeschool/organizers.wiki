@@ -1,6 +1,6 @@
 ## Pick a Date
 - [ ] Ask your chapter for feedback on a meeting day/time through your issue tracker
-- [ ] 
+- [ ] Consider sending out a "save the date" notification to your chapter's members
 
 ## Get a Venue
 - [ ] Contact several potential venues in your area that might be a fit to find out their availability, amenities, and pricing
@@ -18,9 +18,11 @@
 
 ## Set Up
 - [ ] Bring lots of power cords.
+- [ ] Set up your projector and make sure it works as expected (especially important to check sound if you're using it)
 - [ ] Put up plenty of indoor and outdoor [signage](https://github.com/nodeschool/organizers/wiki/Venue-Best-Practices#signage).
 - [ ] Put out and label trash/recycling bins (bring extra bags).
 - [ ] Bring paper towels, tape, scissors
+
 
 ## Keep the Momentum
 - [ ] Send out a survey after the event to find out what people loved and what you can do better next time
