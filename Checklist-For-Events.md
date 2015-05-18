@@ -1,6 +1,6 @@
 ## Basic Setup
 - [ ] Ask your chapter for feedback on a meeting day/time through your issue tracker
-- [ ] Make a budget
+- [ ] Make a budget (it's okay to start simple as you figure things out, just start)
 - [ ] Pick a date and start/end times
 - [ ] Consider sending out a "save the date" notification to your chapter's members
 - [ ] Add the event to the NodeSchool site by filling out [this Google form](https://docs.google.com/forms/d/1vYW-Yw82kt_q7WDgBY6gQqFrg3zuD2rDPXEG-cbq7e4/viewform?usp=form_confirm).
@@ -21,10 +21,10 @@
 ## Day Of Setup
 - [ ] Make a point of contact sheet with all the important contact information for your venue POC, vendors, volunteers, sponsors, etc.
 - [ ] Bring lots of power cords.
-- [ ] Set up your projector and make sure it works as expected (especially important to check sound if you're using it)
+- [ ] Set up your projector and make sure it works as expected (especially important to check: sound if you're using it, color contrast during daytime)
 - [ ] Put up plenty of indoor and outdoor [signage](https://github.com/nodeschool/organizers/wiki/Venue-Best-Practices#signage).
 - [ ] Put out and label trash/recycling bins (bring extra bags).
-- [ ] Bring paper towels, tape, scissors
+- [ ] Bring paper towels, tape, scissors, pens/markers, notepads
 
 
 ## Keep the Momentum
