@@ -25,7 +25,7 @@
 - [ ] Put up plenty of indoor and outdoor [signage](https://github.com/nodeschool/organizers/wiki/Venue-Best-Practices#signage).
 - [ ] Put out and label trash/recycling bins (bring extra bags).
 - [ ] Bring paper towels, tape, scissors, pens/markers, notepads
-
+- [ ] Figure out a lost and found if you're running a larger event.
 
 ## Keep the Momentum
 - [ ] Send out a survey after the event to find out what people loved and what you can do better next time
