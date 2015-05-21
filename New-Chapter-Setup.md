@@ -1,4 +1,4 @@
-The definitive guide to setting up a NdoeSchool chapter is a [README file on the Organizer repo](https://github.com/nodeschool/organizers/blob/master/README.md#how-to-start-a-new-nodeschool-chapter).
+The definitive guide to setting up a NodeSchool chapter is a [README file on the Organizer repo](https://github.com/nodeschool/organizers/blob/master/README.md#how-to-start-a-new-nodeschool-chapter).
 
 The rest of the content on this page has simply been transitioned from [the wiki on NodeSchool Discussions](https://github.com/nodeschool/discussions/wiki/Before-you-start-with-a-workshopper...).
 ## Before you start with a workshopper
