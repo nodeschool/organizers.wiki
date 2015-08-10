@@ -13,7 +13,7 @@ This is how it's happening in Denton TX.  I'm sure other people will have other 
 
 ### Format.  
 
-NodeSchool offers self-paced workshoppers that teach node and web programming.  Someone could get alot out of NodeSchool w/o actually ever joining a chapter.  Chapters offer opportunities for socializing, help, and mentoring.  So anyone visiting your chapter should be looking for one of those.
+NodeSchool offers self-paced workshoppers that teach node and web programming.  Someone could get alot out of NodeSchool w/o actually ever joining a chapter.  Chapters offer opportunities for socializing, help, mentoring, community, or co-working.  So anyone visiting your chapter is probably looking to fill one of those needs.
 
 Here's the format we use in Denton, which we stole from Dallas TX.
 
@@ -21,7 +21,11 @@ Here's the format we use in Denton, which we stole from Dallas TX.
 
 1) The News.  Finding the unknown unknown.  Bring one thing that's new and cool in node.  New Version, new Package, new Tools.  It doesn't need to be new to node, just new to you.  Ask other people for their news.  
 
-2) The Speaker.  Not always, but sometimes.  Project launches, package authors, language features etc.  I don't recommend "Intro to Node" as that's not new information.  *Ask people to contact you about speaking*.  5-30 mins max.  See also "lightning talks"
+2) The Speaker.  Not always, but sometimes.  Project launches, package authors, language features etc.  I don't recommend "Intro to Node" as that's not new information.  See also "Lighning talks".  Keep expectations at short.
+   - Is there anything you'd like a quick talk on?
+   - Anyone here know that?
+   - Do you have something to share or demo?
+
 
 #### Parallel Play (90 mins of anything appropriate to have music in the background): 
 
