@@ -1,3 +1,40 @@
+## First Meetups
+
+This is how it's happening in Denton TX.  I'm sure other people will have other opportunities and challenges.  First I visited other NodeSchools.  This helped to see how other people did it.  If there isn't a NodeSchool near you, below are some things I noticed that worked:
+
+### Format.  
+
+NodeSchool offers self-paced workshoppers that teach node and web programming.  Someone could get alot out of NodeSchool w/o actually ever joining a chapter.  Chapters offer opportunities for socializing, help, and mentoring.  So anyone visiting your chapter should be looking for one of those.
+
+Here's the format we use in Denton, which we stole from Dallas TX.
+
+Group Attention (10-30 mins):
+
+1) The News.  Finding the unknown unknown.  Bring one thing that's new and cool in node.  New Version, new Package, new Tools.  It doesn't need to be new to node, just new to you.  Ask other people for their news.  
+
+2) The Speaker.  Not always, but sometimes.  Project launches, package authors, language features etc.  I don't recommend "Intro to Node" as that's not new information.  *Ask people to contact you about speaking*.  5-30 mins max.  See also "lightning talks"
+
+Parallel Play (90 mins of anything appropriate to have music in the background): 
+
+3) Workshopping.
+
+ - Announce a "Getting Started Table" (or front of room).  This implies consent for mentors to hover.
+ - Announce a "Quiet Work Table" (or back of room).  For people who don't want/need hovering.
+ - "Buddy up"
+   - Ask people to pick a buddy (default someone they are sitting next to).  
+   - It's ok to ask your buddy a question.  
+   - It's ok to ask your buddy if they want help.  
+   - Buddies are an opportunity to pair program a workshop and get a sticker.
+ - As a group, do a <5 min demo on howto do a workshop.  Setup do the first lesson in 'javascripting'
+ - Ask Mentors as a team to ask everyone at least once if they need help.
+
+4) Stickers.  
+Stickers are too expensive.  Internet please fix that.  We use the stickers as an "Achievement Badge" for completing a full workshop.
+
+### Vision
+
+Our vision is to create a space for community around learning and practicing the craft of Node.js programming.  That space should be "opt-in" and compatible with parallel play.
+
 ## How to Onboard New Members
 
 
