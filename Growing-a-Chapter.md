@@ -1,3 +1,12 @@
+## How to Onboard New Members
+
+
+## Stimulating Online Discussions
+
+
+## Getting More Help
+Don't try to do it alone! Here are some tips for getting help running your group.
+
 ## First Meetups
 
 This is how it's happening in Denton TX.  I'm sure other people will have other opportunities and challenges.  First I visited other NodeSchools.  This helped to see how other people did it.  If there isn't a NodeSchool near you, below are some things I noticed that worked:
@@ -34,12 +43,3 @@ Stickers are too expensive.  Internet please fix that.  We use the stickers as a
 ### Vision
 
 Our vision is to create a space for community around learning and practicing the craft of Node.js programming.  That space should be "opt-in" and compatible with parallel play.
-
-## How to Onboard New Members
-
-
-## Stimulating Online Discussions
-
-
-## Getting More Help
-Don't try to do it alone! Here are some tips for getting help running your group.
