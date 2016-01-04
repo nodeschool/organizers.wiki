@@ -12,7 +12,7 @@
 - [ ] Reach out directly to different groups that you want to see attend. Find existing tech groups like JS meetups, women in tech groups, people of color in tech groups, gender neutral groups etc and inviting them to come and learn node. (If you don't reach out beyond who you know personally then your event will likely be less diverse, and nobody likes a monoculture.)
 
 ## Attract Attendees
-- [ ] [Order stickers](http://hexb.in/sticker.html). Seriously, people love these. Order them early.
+- [ ] [Order stickers](http://hexb.in/sticker.html). Seriously, people love these. Order them early. If you dont have one, create one using this [stickerify](http://www.finnpauls.de/nodeschool-stickerify/)
 - [ ] Find similar groups in your area and reach out to those organizers about inviting their members and/or partnering on an event
 - [ ] Share your event registration link on social media (Twitter, Facebook, everywhere) more than once.
 - [ ] Send a reminder email to attendees the day before, and include a map with parking, transit, accessibility, and organizer contact info for attendees.
