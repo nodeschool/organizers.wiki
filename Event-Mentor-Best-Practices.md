@@ -181,7 +181,7 @@ Many of the Workshoppers suggest using `npm -g` for packages.
 You may want to tell the Student about `npm list -g` so they can review all of their globally-installed packages at the end of the day.
 
 If the Student wishes to be more organized, they can create a directory for their NodeSchool project work and run `npm init` to create a baseline `package.json`.
-This changees the nature of Workshopper instructions in a couple of ways
+This changes the nature of Workshopper instructions in a couple of ways
 
 - Use of `npm install -g` instead of `npm install --save`
 - To execute the `foo` binary for the 'foo' NodeSchool project, you'd do `./node_modules/.bin/foo`
