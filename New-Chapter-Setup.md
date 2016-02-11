@@ -16,7 +16,7 @@ The rest of the content on this page has simply been transitioned from [the wiki
 1. Get invited to the ti.to event page by posting your email [here](https://github.com/nodeschool/discussions/issues/319)
 1. Create a ti.to page for your event
 1. Create a lanyrd.com page event for your event
-1. Add your event to [this spreadsheet](https://docs.google.com/a/github.com/spreadsheet/ccc?key=0AuOjlXjUrSbAdE1XRFJkeEJZQ1NSelhILUR0NXdBWUE#gid=0)
+1. Add your event to [this spreadsheet](https://docs.google.com/forms/d/1vYW-Yw82kt_q7WDgBY6gQqFrg3zuD2rDPXEG-cbq7e4/viewform)
 
 ---
 
