@@ -149,7 +149,7 @@ You get extra gold stars here if you are familiar with [Windows](#experience-wit
 
 ### Install Node
 
-A Student will need access to both both Node.js and NPM.
+A Student will need access to both Node.js and NPM.
 Some good strategies are
 
 - Install a Node version manager, such as [nvm](https://github.com/creationix/nvm) or [nave](https://github.com/isaacs/nave)
