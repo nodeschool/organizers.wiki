@@ -162,7 +162,7 @@ Some good strategies are
 
   It's convenient, but you'll get whatever the "latest" version of Node is according to their packaging.
 
-- Download and install the [Node](https://nodejs.org/download/) + [NPM](https://www.npmjs.com/) binaries
+- Download and install the [Node](https://nodejs.org/en/download/) + [NPM](https://www.npmjs.com/) binaries
 
 As usual, avoid using `sudo` priveleges as much as possible.
 
@@ -193,7 +193,7 @@ It's a cleaner way to do things, if the Student wants to take on the additional 
 
 ### Setup &amp; Installation
 
-- [Node.js Downloads](https://nodejs.org/download/)
+- [Node.js Downloads](https://nodejs.org/en/download/)
 - [NodeSchool Workshoppers](http://nodeschool.io/#workshoppers)
 - [nvm](https://github.com/creationix/nvm)
 - [Git Downloads](http://git-scm.com/downloads)
