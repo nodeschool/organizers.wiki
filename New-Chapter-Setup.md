@@ -45,9 +45,9 @@ Contribute and play nicely as a _member of the community_ and you're more likely
 ## System
 - [Windows](#windows)
 - [Mac](#mac)
+- [Fedora/RHEL/CentOS](#fedorarhelcentos)
 - [Ubuntu/Debian](#ubuntudebian)
 - [Raspberry PI](#raspberrypi)
-
 
 ### Windows
 
@@ -96,6 +96,16 @@ Some workshoppers (or Node modules in general) have [c bindings](https://nodejs.
 
 ##### Path
 Some installations show this error: `-bash: javascripting: command not found`. It seems like [this guide](http://architectryan.com/2012/10/02/add-to-the-path-on-mac-os-x-mountain-lion/#.VQ8skSqqqkq) is of good help.
+
+### Fedora/RHEL/CentOS
+
+The easiest way to install Node.js is to use the script provided by [NodeSource](https://nodesource.com/) to install current Node.js [LTS](https://github.com/nodejs/LTS). 
+
+Execute the following command in the terminal and follow the instructions on screen.
+
+```bash
+curl -sL https://rpm.nodesource.com/setup_6.x | sudo bash -
+```
 
 ### Ubuntu/Debian
 
