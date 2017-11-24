@@ -9,7 +9,7 @@ Here's some general advice &amp; guidelines, and links to useful resources.
 - [Mentoring Resources](#mentoring-resources)
 
 > This document is currently very Mac-focused.
-> Much of the advice will also line up with with *nix-based systems.
+> Much of the advice will also line up with *nix-based systems.
 > Contributions from [Windows](#experience-with-windows)-savvy developers are appreciated.
 
 ## General Guidelines
