@@ -51,7 +51,7 @@ Contribute and play nicely as a _member of the community_ and you're more likely
 
 ### Windows
 
-1. Use the [Installer](http://nodejs.org/download/) to install Node.js.
+1. Use the [Installer](http://nodejs.org/ to install Node.js.
 2. Install [Git](https://msysgit.github.io/)
 3. Restart the computer (to make sure the [`PATH` variable](http://www.computerhope.com/issues/ch000549.htm) is set properly)
 
